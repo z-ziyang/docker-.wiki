@@ -1,4 +1,5 @@
 ## 下载release二进制 ，命令开启：
+https://github.com/google/cadvisor/releases/download/v0.23.0/cadvisor
 ./cadvisor -storage_driver=influxdb -storage_driver_db=cadvisor -storage_driver_host=192.168.137.49:8086
 
 ## 官方参考：
