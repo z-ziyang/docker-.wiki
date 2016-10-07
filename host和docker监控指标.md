@@ -10,5 +10,6 @@ SYSTEM：系统负载,load1;load15;load5
 docker:
 docker_container_mem,docker_container_cpu,docker_container_net,docker_container_nlkio,docker_,docker_data,docker_metadata。基本上是通过docker api进行采集docker容器相关的监控指标的
 
-相关链接：
+监控指标相关链接：
 https://my.oschina.net/xxbAndy/blog/751330
+http://www.infoq.com/cn/news/2016/08/containermetrics?utm_source=tuicool&utm_medium=referral
